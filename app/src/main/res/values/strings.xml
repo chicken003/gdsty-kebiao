@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">广生态课表</string>
+    <string name="school_subtitle">广东生态工程职业学院 · 强智教务系统</string>
+    <string name="login_title">登录</string>
+    <string name="cas_section">学号登录（无需 VPN）</string>
+    <string name="cas_user_hint">学号</string>
+    <string name="cas_pass_hint">教务系统密码</string>
+    <string name="captcha_hint">验证码</string>
+    <string name="captcha_refresh">点击图片刷新验证码</string>
+    <string name="captcha_tip">看不清？点右边的图片换一张</string>
+    <string name="login_note">账号密码只用 Base64 编码后发给学校教务系统，本地不明文保存。</string>
+    <string name="remember">记住账号密码</string>
+    <string name="do_login">登录并同步</string>
+    <string name="refresh">刷新</string>
+    <string name="logout">退出登录</string>
+    <string name="week_fmt">第 %1$d 周</string>
+    <string name="settings">设置</string>
+    <string name="widget_desc">下一节课与今日课程</string>
+    <string name="widget_desc_wide">今日课程一览</string>
+    <string name="widget_desc_big">整日课表与下一节课</string>
+</resources>

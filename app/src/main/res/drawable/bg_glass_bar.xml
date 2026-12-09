@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  2.0 玻璃底栏：两层叠在一起。
+  第一层是原来的半透明渐变 + 细描边，第二层是只在顶部渐隐的受光层，
+  让毛玻璃看起来有厚度、上沿被光照到，而不是一块均匀的磨砂片。
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape>
+            <gradient
+                android:angle="270"
+                android:endColor="@color/glass_bottom"
+                android:startColor="@color/glass_top" />
+            <corners android:radius="36dp" />
+            <stroke
+                android:width="1dp"
+                android:color="@color/glass_stroke" />
+        </shape>
+    </item>
+
+    <item>
+        <shape>
+            <gradient
+                android:angle="270"
+                android:endColor="@color/glass_sheen_zero"
+                android:startColor="@color/glass_sheen" />
+            <corners android:radius="36dp" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 新页面进入：淡入 + 轻微上浮。只动透明度与位移，文字不会因缩放变虚 -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:anim/decelerate_interpolator">
+
+    <alpha
+        android:duration="220"
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0" />
+
+    <translate
+        android:duration="280"
+        android:fromYDelta="6%"
+        android:toYDelta="0%" />
+</set>

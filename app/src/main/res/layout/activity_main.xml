@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <include
+        android:id="@+id/pageWeek"
+        layout="@layout/page_week" />
+
+    <include
+        android:id="@+id/pageToday"
+        layout="@layout/page_today" />
+
+    <include
+        android:id="@+id/pageProfile"
+        layout="@layout/page_profile" />
+
+    <include
+        android:id="@+id/bottomBar"
+        layout="@layout/view_glass_bar" />
+</FrameLayout>

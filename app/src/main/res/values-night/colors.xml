@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色主题 -->
+    <color name="bg">#0B0C10</color>
+    <color name="surface">#15171E</color>
+    <color name="surface2">#1C1F28</color>
+    <color name="text">#E8EAF0</color>
+    <color name="text_dim">#8A8F9C</color>
+    <color name="text_faint">#5B616E</color>
+    <color name="accent">#6C5CE7</color>
+    <color name="line">#22252E</color>
+
+    <color name="on_accent">#FFFFFF</color>
+    <color name="danger">#FF6B6B</color>
+    <color name="bell_on">#F2C94C</color>
+    <color name="card_soft">#12141B</color>
+    <color name="card_stroke">#1AFFFFFF</color>
+    <color name="grid_break">#101218</color>
+    <color name="highlight">#7FA8FF</color>
+    <color name="tab_selected_sub">#DCD8FF</color>
+
+    <color name="glass_top">#14FFFFFF</color>
+    <color name="glass_bottom">#08FFFFFF</color>
+    <color name="glass_stroke">#26FFFFFF</color>
+    <color name="glass_indicator">#1AFFFFFF</color>
+    <color name="glass_indicator_stroke">#20FFFFFF</color>
+    <color name="glass_sheen">#1FFFFFFF</color>
+    <color name="glass_sheen_zero">#00FFFFFF</color>
+
+    <color name="course_cell_text">#EDEAF7</color>
+    <color name="course_cell_sub">#A9A4C4</color>
+</resources>
