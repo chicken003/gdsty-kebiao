@@ -16,24 +16,15 @@ jobs:
           fetch-depth: 0
 
       - name: 1-下载源码包
-        run: |
-          set -x
-          curl -fL --max-time 120 -o /tmp/src.tgz "https://aka.doubaocdn.com/s/tAhSXQWyta"
-          ls -lh /tmp/src.tgz
+        run: curl -fL --max-time 120 -o /tmp/src.tgz "https://aka.doubaocdn.com/s/tAhSXQWyta"
 
       - name: 2-解包
-        run: |
-          set -x
-          tar tzf /tmp/src.tgz | head -3
-          tar xzf /tmp/src.tgz -C .
-          ls app/src/main/java/com/example/timetable | head -3
+        run: tar xzf /tmp/src.tgz -C .
 
       - name: 3-提交并推送
         run: |
-          set -x
-          rm -f .github/workflows/bootstrap.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git add -A ':!.github/workflows'
           git commit -m "chore: 同步广生态课表 1.0.0 源码"
           git push origin HEAD:main
