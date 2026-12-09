@@ -12,19 +12,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: 已有源码则跳过
-        id: check
+      - name: 1-下载源码包
         run: |
-          if [ -f app/src/main/java/com/example/timetable/Api.kt ]; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          fi
+          set -x
+          curl -fL --max-time 120 -o /tmp/src.tgz "https://aka.doubaocdn.com/s/tAhSXQWyta"
+          ls -lh /tmp/src.tgz
 
-      - name: 下载并提交源码
-        if: steps.check.outputs.skip != 'true'
+      - name: 2-解包
         run: |
-          curl -fsSL -o /tmp/src.tgz "https://aka.doubaocdn.com/s/tAhSXQWyta"
+          set -x
+          tar tzf /tmp/src.tgz | head -3
           tar xzf /tmp/src.tgz -C .
+          ls app/src/main/java/com/example/timetable | head -3
+
+      - name: 3-提交并推送
+        run: |
+          set -x
           rm -f .github/workflows/bootstrap.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
